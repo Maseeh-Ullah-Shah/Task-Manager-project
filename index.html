@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div>
+    <h1>📋 Task Manager</h1>
+    <p class="subtitle">DOM Practice Assignment — Pure HTML, CSS & Vanilla JS</p>
+  </div>
+
+  <!-- ① STATS -->
+  <div class="section">
+    <div class="section-label">Overview</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-num" id="stat-total">0</div>
+        <div class="stat-lbl">Total Tasks</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-done">0</div>
+        <div class="stat-lbl">Completed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="stat-pending">0</div>
+        <div class="stat-lbl">Pending</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ② TASK CREATION MODULE -->
+  <div class="section">
+    <div class="section-label">① Task Creation — createElement / appendChild</div>
+    <div class="form-row">
+      <input type="text" id="task-input" placeholder="Enter task title..." />
+      <select id="category-select">
+        <option value="">Select category</option>
+        <option value="work">💼 Work</option>
+        <option value="study">📚 Study</option>
+        <option value="personal">🏠 Personal</option>
+        <option value="health">🏋️ Health</option>
+      </select>
+      <button class="btn-add" id="add-btn">Add Task</button>
+    </div>
+  </div>
+
+  <!-- ③ TASK LIST -->
+  <div class="section">
+    <div class="section-label">Task Cards — DOM Manipulation</div>
+    <div id="task-list">
+      <div class="empty-state" id="empty-msg">No tasks yet. Add one above ↑</div>
+    </div>
+  </div>
+
+  <!-- ④ ATTRIBUTES vs PROPERTIES DEMO -->
+  <div class="section">
+    <div class="section-label">② Attributes vs Properties — Demonstration</div>
+    <div class="demo-box">
+      <p>
+        Type something in the box below, then click "Check". You'll see that
+        <code style="color:#a5b4fc">input.value</code> shows what you typed NOW (the live property),
+        while <code style="color:#86efac">input.getAttribute("value")</code> shows the original
+        HTML attribute value (the initial default, which never changes).
+      </p>
+      <div class="demo-input-row">
+        <input type="text" id="demo-input" value="Hello" placeholder="Change me and click Check..." />
+        <button class="btn-check" id="check-btn">Check</button>
+      </div>
+      <div class="result-grid">
+        <div class="result-box">
+          <div class="label">input.value</div>
+          <div class="value" id="result-prop">Hello</div>
+          <div class="explain">Live DOM property — updates as you type</div>
+        </div>
+        <div class="result-box">
+          <div class="label">input.getAttribute("value")</div>
+          <div class="value" id="result-attr">Hello</div>
+          <div class="explain">HTML attribute — stays as the initial value</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
